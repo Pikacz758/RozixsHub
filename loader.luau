@@ -7,7 +7,7 @@ local HttpService = game:GetService("HttpService")
 local LocalPlayer = Players.LocalPlayer
 
 -- Configuration
-local GITHUB_RAW_URL = "https://raw.githubusercontent.com/yourusername/roblox-cheat/main"
+local GITHUB_RAW_URL = "Pikacz758/RozixsHub/refs/heads/main/"
 local SCRIPT_VERSION = "1.0"
 
 -- Scripts to load
@@ -246,5 +246,6 @@ _G.RozixLoader = {
         return checkVersion()
     end
 }
+
 
 printLog("Rozix Loader initialized. Use _G.RozixLoader.Reload() to reload scripts.")
